@@ -1,0 +1,11 @@
+,Scenario 1,Scenario 2,Scenario 3
+Location,"Calvi, Corsica (FR)",Hlučín near Ostrava (CZ),"Chautara, Sindhupalchowk (NP)"
+"Season, period of use","Summer, 06-03 to 07-08 (36 d)","Winter, 01-10 to 02-14 (36 d)","Spring, 03-17 to 03-31 (15 d)"
+Transport (outward and return where applicable),"truck 1,760 km, ship 500 km","truck 1,800 km","truck 100 km, air 6,800 km"
+Peak load / energy demand,"7.4 kW / 2,408 kWh","45.0 kW / 27,675 kWh","14.8 kW / 2,841 kWh"
+Actual system: diesel units,2 x 4.8 kW,10 x 4.8 kW,4 x 4.8 kW
+Actual system: CO2 transport / operation / total,0.12 / 2.76 / 2.88 t,0.57 / 31.69 / 32.25 t,3.35 / 3.25 / 6.60 t
+New system: diesel units,1 x 4.8 kW,8 x 4.8 kW,3 x 4.8 kW
+New system: PV / wind / battery,18.0 kWp / 0.4 kW / 30 kWh,60.0 kWp / 2.0 kW / 30 kWh,6.0 kWp / 0.0 kW / 0 kWh
+New system: CO2 transport / operation / total,0.60 / 0.02 / 0.63 t,1.32 / 26.11 / 27.43 t,3.21 / 2.71 / 5.92 t
+Change of total CO2 emissions,-2.26 t (-78.3 %),-4.83 t (-15.0 %),-0.68 t (-10.3 %)
