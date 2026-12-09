@@ -2,7 +2,7 @@
 
 ## v1.1.0 (2026) - revision for Open Research Europe, version 2 of the article
 
-Archived on Zenodo: [LEON HIMMELSBACH: DOI v1.1]. The results of version 2 of the article were calculated with
+Archived on Zenodo: 10.5281/zenodo.25010627. The results of version 2 of the article were calculated with
 this version (`python run_scenarios.py`).
 
 ### Corrections (these change the results)
